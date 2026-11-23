@@ -17,7 +17,7 @@ Amante de Maquinas, Algoritmos e Malwares.
 
 - ☢️ Não mexer no Memory Allocator depois das 3 da manhã...
 - ⚙️ Ponteiros, Scheduler, Deadlocks, Registers e Assembly
-- 🦎 Usuário de Zig, aprendi num fim de semana só de bobeira.
+- 🦎 Usuário de Zig, aprendi num fim de semana de bobeira.
 
 ---
 
@@ -47,13 +47,13 @@ Amante de Maquinas, Algoritmos e Malwares.
 | Linguagem | Utilidades |
 | :--- | :--- |
 | C | Meu xodó, primeiro contato com programação |
-| C++ | Manual de avião, mas é interessante |
+| C++ | interessante |
 | Rust | O compilador que me odeia |
-| Zig | Uso as vezes pra testar uns negócios ai |
-| Assembly | x86_64 / AArch64. Quando C já não tanca |
-| HolyC | Só pra brincar |
-| Python | Já usei para controlar um Packet Sniffer |
-| Java | Logo bonita, mas é cheia de fru-fru |
+| Zig | Uso as veis pra testar uns negocios ai |
+| Assembly | x86_64 / AArch64. Quando C ja nao tanca |
+| HolyC | So pra brincar |
+| Python | Ja usei para controlar um Packet Sniffer |
+| Java | cheio de fru-fru |
 | JavaScript | Muito automatizada e enjoadinha |
 | TypeScript | É JS com grife |
 
