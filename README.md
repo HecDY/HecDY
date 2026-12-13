@@ -90,6 +90,16 @@ More experiments, utilities and low-level projects are under development.
 
 root@hecdy:~# _
 ```
+```text
+# cowsay++
+ ____________
+< metasploit >
+ ------------
+       \   ,__,
+        \  (oo)____
+           (__)    )\
+              ||--|| *
+```
 
 <details>
 <summary>root access // miscellaneous</summary>
