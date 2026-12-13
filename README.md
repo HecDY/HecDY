@@ -2,6 +2,15 @@
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=00FF9C&width=600&lines=Exploring+the+machine.;Understanding+what+happens+beneath.;Code.+Memory.+Architecture.)
 
+```text
+   /'___\  /'___\           /'___\
+  /\ \__/ /\ \__/  __  __  /\ \__/
+  \ \ ,__\\ \ ,__\/\ \/\ \ \ \ ,__\
+   \ \ \_/ \ \ \_/\ \ \_\ \ \ \ \_/
+    \ \_\   \ \_\  \ \____/  \ \_\
+     \/_/    \/_/   \/___/    \/_/
+```
+
 `C` · `C++` · `RUST` · `ZIG` · `x86_64 ASM` · `HOLYC`
 
 ---
