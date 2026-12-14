@@ -81,7 +81,7 @@ More experiments, utilities and low-level projects are under development.
 ',$$P       ,ggs.     `$$b:    Uptime: 22 hours, 28 mins
 `d$$'     ,$P"'   .    $$$     Packages: 3130 (dpkg), 51 (flatpak)
  $$P      d$'     ,    $$P     Shell: bash 5.2.37
- $$:      $$.   -    ,d$$'     Display (ROG PG32UCDM): 3840x2160 @ 240 Hz in 32" [External]
+ $$:      $$.   -    ,d$$'     Display (LS32CG552): 2560x1440 @ 165 Hz in 32" [Curved]
  $$;      Y$b._   _,d$P'       DE: KDE Plasma 6.3.6
  Y$$.    `.`"Y$$$$P"'          WM: KWin (Wayland)
  `$$b      "-.__               WM Theme: plastik
