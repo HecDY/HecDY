@@ -90,11 +90,11 @@ More experiments, utilities and low-level projects are under development.
      `$$b.                     Font: Noto Sans (10pt) [Qt], Noto Sans (10pt) [GTK2/3/4]
        `Y$$b.                  Cursor: breeze (24px)
          `"Y$b._               Terminal: konsole 25.4.2
-             `""""             CPU: AMD Ryzen 9 9950X3D (32) @ 5.70 GHz
-                               GPU: 【entity-NVIDIA¦canonical_name=NVIDIA】 GeForce RTX 5080 16GB
-                               Memory: 18.42 GiB / 32.00 GiB (57%)
+             `""""             CPU: 【entity-AMD¦canonical_name=AMD】 Ryzen 5 7600 (12) @ 5.10 GHz
+                               GPU: NVIDIA GeForce RTX 4060 8GB
+                               Memory: 11.24 GiB / 32.00 GiB (35%)
                                Swap: 9.28 GiB / 32.00 GiB (29%)
-                               Disk (/): 412 GiB / 1.82 TiB (22%) - ext4
+                               Disk (/): 312 GiB / 953 GiB (32%) - ext4
                                Local IP (enp2s0): 192.168.x.x
                                Locale: pt_BR.UTF-8
 
