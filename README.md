@@ -77,7 +77,7 @@ More experiments, utilities and low-level projects are under development.
         _,met$$$$$gg.          hector@HectorDY0x00
      ,g$$$$$$$$$$$$$$$P.       -------------------
    ,g$$P""       """Y$$.".     OS: Debian GNU/Linux 13 (trixie) x86_64
-  ,$$P'              `$$$.     Kernel: Linux 6.12.121+deb13-amd64
+  ,$$P'              `$$$.     Kernel: Linux 6.12.20+deb13-amd64
 ',$$P       ,ggs.     `$$b:    Uptime: 22 hours, 28 mins
 `d$$'     ,$P"'   .    $$$     Packages: 3130 (dpkg), 51 (flatpak)
  $$P      d$'     ,    $$P     Shell: bash 5.2.37
@@ -90,12 +90,11 @@ More experiments, utilities and low-level projects are under development.
      `$$b.                     Font: Noto Sans (10pt) [Qt], Noto Sans (10pt) [GTK2/3/4]
        `Y$$b.                  Cursor: breeze (24px)
          `"Y$b._               Terminal: konsole 25.4.2
-             `""""             CPU: 【entity-AMD¦canonical_name=AMD】 Ryzen 9 9950X3D (32) @ 5.7 GHz
-                               GPU 1: NVIDIA GeForce RTX 5090 @ 2.41 GHz [Discrete]
-                               GPU 2: NVIDIA GeForce RTX 5090 @ 2.41 GHz [Discrete]
-                               Memory: 74.24 GiB / 128.00 GiB (58%)
+             `""""             CPU: AMD Ryzen 9 9950X3D (32) @ 5.70 GHz
+                               GPU: 【entity-NVIDIA¦canonical_name=NVIDIA】 GeForce RTX 5080 16GB
+                               Memory: 18.42 GiB / 32.00 GiB (57%)
                                Swap: 9.28 GiB / 32.00 GiB (29%)
-                               Disk (/): 1.2 TiB / 2.00 TiB - ext4
+                               Disk (/): 412 GiB / 1.82 TiB (22%) - ext4
                                Local IP (enp2s0): 192.168.x.x
                                Locale: pt_BR.UTF-8
 
