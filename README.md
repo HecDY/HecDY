@@ -71,12 +71,27 @@ More experiments, utilities and low-level projects are under development.
 
 ---
 
-### `$ neofetch`
+### `$ fastfetch`
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HecDY&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HecDY&layout=compact&hide_border=true&bg_color=0d1117&title_color=00ff9c&text_color=c9d1d9)
-
+```text
+        _,met$$$$$gg.          hector@HectorDY0x00
+     ,g$$$$$$$$$$$$$$$P.       -------------------
+   ,g$$P""       """Y$$.".     OS: Debian GNU/Linux 13 (trixie) x86_64
+  ,$$P'              `$$$.     Kernel: Linux 6.12.121+deb13-amd64
+',$$P       ,ggs.     `$$b:    Uptime: 10 hours, 43 mins
+`d$$'     ,$P"'   .    $$$     Packages: 3130 (dpkg), 51 (flatpak)
+ $$P      d$'     ,    $$P     Shell: bash 5.2.37
+ $$:      $$.   -    ,d$$'     Display (CZ270F100): 1920x1080 @ 75 Hz in 27" [External]
+ $$;      Y$b._   _,d$P'       DE: KDE Plasma 6.3.6
+ Y$$.    `.`"Y$$$$P"'          WM: KWin (Wayland)
+ `$$b      "-.__               WM Theme: plastik
+  `Y$$b                        Theme: Windows (Scratchy) [Qt], Breeze-Dark [GTK2], Breeze [GTK3/4]
+   `Y$$.                       Icons: breeze [Qt], breeze [GTK2/3/4]
+     `$$b.                     Font: Noto Sans (10pt) [Qt], Noto Sans (10pt) [GTK2/3/4]
+       `Y$$b.                  Cursor: breeze (24px)
+         `"Y$b._               Terminal: konsole 25.4.2
+             `""""                      
+```
 ---
 
 ### `$ ./system_status`
