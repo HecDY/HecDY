@@ -78,10 +78,10 @@ More experiments, utilities and low-level projects are under development.
      ,g$$$$$$$$$$$$$$$P.       -------------------
    ,g$$P""       """Y$$.".     OS: Debian GNU/Linux 13 (trixie) x86_64
   ,$$P'              `$$$.     Kernel: Linux 6.12.121+deb13-amd64
-',$$P       ,ggs.     `$$b:    Uptime: 10 hours, 43 mins
+',$$P       ,ggs.     `$$b:    Uptime: 22 hours, 28 mins
 `d$$'     ,$P"'   .    $$$     Packages: 3130 (dpkg), 51 (flatpak)
  $$P      d$'     ,    $$P     Shell: bash 5.2.37
- $$:      $$.   -    ,d$$'     Display (CZ270F100): 1920x1080 @ 75 Hz in 27" [External]
+ $$:      $$.   -    ,d$$'     Display (ROG PG32UCDM): 3840x2160 @ 240 Hz in 32" [External]
  $$;      Y$b._   _,d$P'       DE: KDE Plasma 6.3.6
  Y$$.    `.`"Y$$$$P"'          WM: KWin (Wayland)
  `$$b      "-.__               WM Theme: plastik
