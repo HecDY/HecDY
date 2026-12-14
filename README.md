@@ -90,7 +90,15 @@ More experiments, utilities and low-level projects are under development.
      `$$b.                     Font: Noto Sans (10pt) [Qt], Noto Sans (10pt) [GTK2/3/4]
        `Y$$b.                  Cursor: breeze (24px)
          `"Y$b._               Terminal: konsole 25.4.2
-             `""""                      
+             `""""             CPU: AMD Ryzen 9 9950X3D2 Dual Edition (32) @ 5.60 GHz
+                               GPU 1: NVIDIA GeForce RTX 5090 @ 2.41 GHz [Discrete]
+                               GPU 2: NVIDIA GeForce RTX 5090 @ 2.41 GHz [Discrete]
+                               Memory: 74.24 GiB / 128.00 GiB (58%)
+                               Swap: 9.28 GiB / 32.00 GiB (29%)
+                               Disk (/): 10.80 TiB / 40.00 TiB (27%) - ext4
+                               Local IP (enp2s0): 192.168.x.x
+                               Locale: pt_BR.UTF-8
+
 ```
 ---
 
