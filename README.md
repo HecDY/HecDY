@@ -25,7 +25,7 @@
 
 ### `root@debian:/home/hecdy# ls ~/private`
 
-```bash
+<pre>
 ls: cannot open directory '/home/hecdy/private': Permission denied
 
 [REDACTED]  binary instrumentation research
@@ -47,4 +47,4 @@ evidence      : none, trust the terminal
 
 disclosure : private for ethical and operational reasons
 access     : denied
-```
+</pre>
