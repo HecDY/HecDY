@@ -11,8 +11,8 @@
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=HecDY&label=PROFILE+VIEWS&color=21262d&style=for-the-badge" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/HecDY?label=Followers&style=for-the-badge&color=30363d&logo=github&logoColor=white" alt="Followers" />
-<img src="https://img.shields.io/github/stars/HecDY?label=Total%20Stars&style=for-the-badge&color=484f58&logo=github&logoColor=black" alt="Total stars" />
+<img src="https://img.shields.io/badge/CLEARANCE-DENIED-30363d?style=for-the-badge&logo=github&logoColor=white" alt="Clearance denied" />
+<img src="https://img.shields.io/badge/AURA-MAXIMUM-484f58?style=for-the-badge&logo=github&logoColor=black" alt="Aura maximum" />
 <img src="https://img.shields.io/badge/STATUS-COMPILING...-8b949e?style=for-the-badge&logoColor=black" alt="Status compiling" />
 
 </div>
