@@ -48,3 +48,9 @@ evidence      : none, trust the terminal
 disclosure : private for ethical and operational reasons
 access     : denied
 </pre>
+
+<br/>
+
+<div align="center">
+  <img width="100%" src="assets/svg/animated/languages-hacker.svg" alt="Language loadout, self-reported" />
+</div>

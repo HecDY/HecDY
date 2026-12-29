@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460">
+<style>.bar{transform-box:fill-box;transform-origin:left;animation:grow 1.2s ease both}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
+<rect x="1" y="1" width="1198" height="458" rx="12" fill="#010409" stroke="#30363d"/>
+<rect x="1" y="1" width="1198" height="42" fill="#0d1117"/>
+<circle cx="28" cy="22" r="6" fill="#30363d"/><circle cx="52" cy="22" r="6" fill="#484f58"/><circle cx="76" cy="22" r="6" fill="#6e7681"/>
+<text x="100" y="27" font-family="monospace" font-size="13" fill="#8b949e">root@debian: ~/arsenal</text>
+<text x="36" y="78" font-family="monospace" font-size="17" fill="#8b949e">root@debian:/home/hecdy# ./langscan --local --private</text>
+<text x="36" y="104" font-family="monospace" font-size="12" fill="#484f58">self-reported loadout, private and local work included</text>
+<text x="36" y="153" font-family="monospace" font-size="16" fill="#c9d1d9">C</text>
+<rect x="190" y="138" width="740" height="18" fill="#161b22"/>
+<rect class="bar" style="animation-delay:0.0s" x="190" y="138" width="740" height="18" fill="#8b949e"/>
+<text x="960" y="153" font-family="monospace" font-size="16" fill="#8b949e">34%</text>
+<text x="36" y="195" font-family="monospace" font-size="16" fill="#c9d1d9">Assembly</text>
+<rect x="190" y="180" width="740" height="18" fill="#161b22"/>
+<rect class="bar" style="animation-delay:0.12s" x="190" y="180" width="479" height="18" fill="#6e7681"/>
+<text x="960" y="195" font-family="monospace" font-size="16" fill="#8b949e">22%</text>
+<text x="36" y="237" font-family="monospace" font-size="16" fill="#c9d1d9">HolyC</text>
+<rect x="190" y="222" width="740" height="18" fill="#161b22"/>
+<rect class="bar" style="animation-delay:0.24s" x="190" y="222" width="305" height="18" fill="#9e6a03"/>
+<text x="960" y="237" font-family="monospace" font-size="16" fill="#8b949e">14%</text>
+<text x="36" y="279" font-family="monospace" font-size="16" fill="#c9d1d9">C++</text>
+<rect x="190" y="264" width="740" height="18" fill="#161b22"/>
+<rect class="bar" style="animation-delay:0.36s" x="190" y="264" width="261" height="18" fill="#0d419d"/>
+<text x="960" y="279" font-family="monospace" font-size="16" fill="#8b949e">12%</text>
+<text x="36" y="321" font-family="monospace" font-size="16" fill="#c9d1d9">Rust</text>
+<rect x="190" y="306" width="740" height="18" fill="#161b22"/>
+<rect class="bar" style="animation-delay:0.48s" x="190" y="306" width="174" height="18" fill="#762d00"/>
+<text x="960" y="321" font-family="monospace" font-size="16" fill="#8b949e">8%</text>
+<text x="36" y="363" font-family="monospace" font-size="16" fill="#c9d1d9">Zig</text>
+<rect x="190" y="348" width="740" height="18" fill="#161b22"/>
+<rect class="bar" style="animation-delay:0.6s" x="190" y="348" width="131" height="18" fill="#633c01"/>
+<text x="960" y="363" font-family="monospace" font-size="16" fill="#8b949e">6%</text>
+<text x="36" y="405" font-family="monospace" font-size="16" fill="#c9d1d9">C#</text>
+<rect x="190" y="390" width="740" height="18" fill="#161b22"/>
+<rect class="bar" style="animation-delay:0.72s" x="190" y="390" width="87" height="18" fill="#3c1e70"/>
+<text x="960" y="405" font-family="monospace" font-size="16" fill="#8b949e">4%</text>
+<text x="36" y="430" font-family="monospace" font-size="12" fill="#484f58">source: local terminal, not GitHub API</text>
+</svg>
