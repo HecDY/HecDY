@@ -17,4 +17,6 @@
 
 </div>
 
-<!-- More sections coming soon. The CPU is warming up. -->
+<div align="center">
+  <img width="100%" src="assets/dividers/divider.svg" alt="Animated divider" />
+</div>
