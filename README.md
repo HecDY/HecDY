@@ -24,6 +24,12 @@
 <br/>
 
 <div align="center">
+  <img width="100%" src="assets/svg/animated/dossier-private.svg" alt="Case file, access denied" />
+</div>
+
+<br/>
+
+<div align="center">
   <img width="100%" src="assets/svg/animated/languages-hacker.svg" alt="Language loadout, self-reported" />
 </div>
 
