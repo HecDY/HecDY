@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70">
+<style>.flow{stroke-dasharray:10 8;animation:flow 6s linear infinite}.blink{animation:blink 1s steps(1) infinite}@keyframes flow{to{stroke-dashoffset:-72}}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}</style>
+<text x="300" y="16" font-family="monospace" font-size="11" fill="#484f58" text-anchor="start" letter-spacing="2">48 65 63 44 59 00 7f 45 4c 46 02 01 01 00</text>
+<text x="20" y="62" font-family="monospace" font-size="11" fill="#30363d" text-anchor="start">$ ./run --silent</text>
+<text x="700" y="62" font-family="monospace" font-size="11" fill="#484f58" text-anchor="start">.text  .data  .bss  heap  stack</text>
+<rect x="320" y="29" width="2" height="12" fill="#21262d"/>
+<rect x="400" y="29" width="2" height="12" fill="#21262d"/>
+<rect x="480" y="29" width="2" height="12" fill="#21262d"/>
+<rect x="560" y="29" width="2" height="12" fill="#21262d"/>
+<rect x="640" y="29" width="2" height="12" fill="#21262d"/>
+<rect x="720" y="29" width="2" height="12" fill="#21262d"/>
+<rect x="800" y="29" width="2" height="12" fill="#21262d"/>
+<rect x="880" y="29" width="2" height="12" fill="#21262d"/>
+<rect x="960" y="29" width="2" height="12" fill="#21262d"/>
+<rect x="1040" y="29" width="2" height="12" fill="#21262d"/>
+<line class="flow" x1="300" y1="35" x2="500" y2="35" stroke="#30363d" stroke-width="2"/>
+<line class="flow" x1="700" y1="35" x2="1080" y2="35" stroke="#30363d" stroke-width="2"/>
+<text x="20" y="42" font-family="monospace" font-size="17" fill="#6e7681" text-anchor="start">root@debian:/home/hecdy#</text>
+<text x="600" y="42" font-family="monospace" font-size="20" fill="#8b949e" text-anchor="middle">[ 0x00 ]</text>
+<circle r="4" fill="#8b949e" opacity="0.8"><animateMotion dur="9s" repeatCount="indefinite" path="M300 35 H1080"/></circle>
+<rect class="blink" x="1100" y="22" width="13" height="24" fill="#8b949e"/>
+</svg>
