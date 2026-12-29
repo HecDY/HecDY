@@ -30,6 +30,10 @@
 <br/>
 
 <div align="center">
+  <img width="100%" src="assets/dividers/divider-hacker.svg" alt="Hacker terminal divider" />
+</div>
+
+<div align="center">
   <img width="100%" src="assets/svg/animated/languages-hacker.svg" alt="Language loadout, self-reported" />
 </div>
 
