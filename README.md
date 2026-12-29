@@ -18,5 +18,5 @@
 </div>
 
 <div align="center">
-  <img width="100%" src="assets/dividers/divider.svg" alt="Animated divider" />
+  <img width="100%" src="assets/dividers/divider-sombrio.svg" alt="Animated divider" />
 </div>
