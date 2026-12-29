@@ -24,7 +24,7 @@
 <br/>
 
 <div align="center">
-  <img width="100%" src="assets/svg/animated/dossier-private.svg" alt="Case file, access denied" />
+  <img width="100%" src="assets/svg/animated/dossier-private.svg?v=2" alt="Case file, access denied" />
 </div>
 
 <br/>
