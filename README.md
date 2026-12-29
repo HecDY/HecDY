@@ -5,15 +5,15 @@
 <br/>
 
 <a href="https://github.com/HecDY">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2200&pause=700&color=FF4D6D&center=true&vCenter=true&width=1000&lines=whoami%3A+low-level+hacker;I+talk+to+the+CPU+so+you+don%27t+have+to;Pointers+fear+me.+Segfaults+respect+me.;HolyC+enthusiast.+TempleOS+enjoyer.;It+works+on+my+machine.+Ship+the+machine." alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2800&pause=1000&color=8b949e&center=true&vCenter=true&width=1000&lines=root%40hecdy%3A~%23+whoami;malware+analysis+%2F+reverse+engineering;offensive+web.+low-level.+no+GUI.;I+dissect+binaries+in+the+dark.;%24+.%2Fexploit+--target+127.0.0.1;access+is+a+matter+of+time." alt="Typing animation" />
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=HecDY&label=PROFILE+VIEWS&color=C9184A&style=for-the-badge" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/HecDY?label=Followers&style=for-the-badge&color=A4133C&logo=github&logoColor=white" alt="Followers" />
-<img src="https://img.shields.io/github/stars/HecDY?label=Total%20Stars&style=for-the-badge&color=FF8500&logo=github&logoColor=black" alt="Total stars" />
-<img src="https://img.shields.io/badge/STATUS-COMPILING...-FF4D6D?style=for-the-badge&logoColor=black" alt="Status compiling" />
+<img src="https://komarev.com/ghpvc/?username=HecDY&label=PROFILE+VIEWS&color=21262d&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/HecDY?label=Followers&style=for-the-badge&color=30363d&logo=github&logoColor=white" alt="Followers" />
+<img src="https://img.shields.io/github/stars/HecDY?label=Total%20Stars&style=for-the-badge&color=484f58&logo=github&logoColor=black" alt="Total stars" />
+<img src="https://img.shields.io/badge/STATUS-COMPILING...-8b949e?style=for-the-badge&logoColor=black" alt="Status compiling" />
 
 </div>
 
