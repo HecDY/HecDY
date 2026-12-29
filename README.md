@@ -10,8 +10,8 @@
 
 <br/>
 
+<img src="https://img.shields.io/badge/LEARNING-SELF--TAUGHT_%28SINCE_AGE_12%29-30363d?style=for-the-badge&logo=github&logoColor=white" alt="Learning self-taught since age 12" />
 <img src="https://komarev.com/ghpvc/?username=HecDY&label=PROFILE+VIEWS&color=21262d&style=for-the-badge" alt="Profile views" />
-<img src="https://img.shields.io/badge/CLEARANCE-DENIED-30363d?style=for-the-badge&logo=github&logoColor=white" alt="Clearance denied" />
 <img src="https://img.shields.io/badge/AURA-MAXIMUM-484f58?style=for-the-badge&logo=github&logoColor=black" alt="Aura maximum" />
 <img src="https://img.shields.io/badge/STATUS-COMPILING...-8b949e?style=for-the-badge&logoColor=black" alt="Status compiling" />
 
