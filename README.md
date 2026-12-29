@@ -60,3 +60,9 @@
   <a href="https://github.com/HecDY/emulador-x86-16bit"><img width="49%" src="assets/svg/animated/card-emulador.svg" alt="emulador-x86-16bit" /></a>
   <img width="49%" src="assets/svg/animated/card-next.svg" alt="Next project loading" />
 </div>
+
+<br/>
+
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/HecDY/HecDY/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
+</div>
