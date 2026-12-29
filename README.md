@@ -52,3 +52,9 @@ access     : denied
 <div align="center">
   <img width="100%" src="assets/svg/animated/languages-hacker.svg" alt="Language loadout, self-reported" />
 </div>
+
+<br/>
+
+<div align="center">
+  <img width="100%" src="assets/svg/animated/arsenal-dark.svg" alt="Arsenal, tools by category" />
+</div>
