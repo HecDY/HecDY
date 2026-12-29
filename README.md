@@ -23,32 +23,6 @@
 
 <br/>
 
-<pre>
-ls: cannot open directory '/home/hecdy/private': Permission denied
-
-[REDACTED]  binary instrumentation research
-[REDACTED]  CPU behavior / emulation studies
-[REDACTED]  offensive web tooling
-[REDACTED]  malware analysis notes
-[REDACTED]  low-level experiments, undisclosed
-[REDACTED]    rewrote reality in Assembly, forgot to commit
-[CLASSIFIED]  set a breakpoint at the entry point of the universe
-[REDACTED]    taught the CPU to confess under GDB interrogation
-[REDACTED]    reverse engineered a segfault that was reverse engineering me
-[CLASSIFIED]  compiled a compiler that compiles compilers, recursively
-[REDACTED]    optimized a loop until it finished before it started
-[REDACTED]    patched the kernel with a hex editor and pure spite
-[CLASSIFIED]  achieved root on a toaster, disclosure denied by the toaster
-
-aura          : maximum
-evidence      : none, trust the terminal
-
-disclosure : private for ethical and operational reasons
-access     : denied
-</pre>
-
-<br/>
-
 <div align="center">
   <img width="100%" src="assets/svg/animated/languages-hacker.svg" alt="Language loadout, self-reported" />
 </div>
@@ -56,10 +30,18 @@ access     : denied
 <br/>
 
 <div align="center">
+  <img width="100%" src="assets/dividers/divider-hacker.svg" alt="Hacker terminal divider" />
+</div>
+
+<div align="center">
   <img width="100%" src="assets/svg/animated/arsenal-dark.svg" alt="Arsenal, tools by category" />
 </div>
 
 <br/>
+
+<div align="center">
+  <img width="100%" src="assets/dividers/divider-hacker.svg" alt="Hacker terminal divider" />
+</div>
 
 <div align="center">
   <a href="https://github.com/HecDY/VessL"><img width="49%" src="assets/svg/animated/card-vessl.svg" alt="VessL" /></a>
