@@ -58,3 +58,13 @@ access     : denied
 <div align="center">
   <img width="100%" src="assets/svg/animated/arsenal-dark.svg" alt="Arsenal, tools by category" />
 </div>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/HecDY/VessL"><img width="49%" src="assets/svg/animated/card-vessl.svg" alt="VessL" /></a>
+  <a href="https://github.com/HecDY/DexSH"><img width="49%" src="assets/svg/animated/card-dexsh.svg" alt="DexSH" /></a>
+  <br/>
+  <a href="https://github.com/HecDY/emulador-x86-16bit"><img width="49%" src="assets/svg/animated/card-emulador.svg" alt="emulador-x86-16bit" /></a>
+  <img width="49%" src="assets/svg/animated/card-next.svg" alt="Next project loading" />
+</div>
