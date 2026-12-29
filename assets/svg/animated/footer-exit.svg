@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+<style>.line{opacity:0;animation:in .4s ease forwards}@keyframes in{to{opacity:1}}.cur{opacity:0;animation:blink 1s steps(1) 1.2s infinite}@keyframes blink{50%{opacity:1}}</style>
+<rect x="1" y="1" width="1198" height="148" fill="#010409" stroke="#21262d"/>
+<text x="36" y="42" font-family="monospace" font-size="16" fill="#8b949e" class="line" style="animation-delay:0.0s">root@debian:/home/hecdy# exit</text>
+<text x="36" y="72" font-family="monospace" font-size="16" fill="#6e7681" class="line" style="animation-delay:0.4s">logout</text>
+<text x="36" y="102" font-family="monospace" font-size="16" fill="#484f58" class="line" style="animation-delay:0.8s">Connection to github.com closed.</text>
+<text x="1010" y="42" font-family="monospace" font-size="12" fill="#30363d" class="line" style="animation-delay:0.8s">[session ended]</text>
+<rect class="cur" x="36" y="116" width="10" height="18" fill="#8b949e"/>
+</svg>

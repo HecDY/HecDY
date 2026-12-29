@@ -66,3 +66,9 @@
 <div align="center">
   <img width="100%" src="https://raw.githubusercontent.com/HecDY/HecDY/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 </div>
+
+<br/>
+
+<div align="center">
+  <img width="100%" src="assets/svg/animated/footer-exit.svg" alt="Session ended" />
+</div>
