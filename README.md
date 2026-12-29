@@ -23,15 +23,28 @@
 
 <br/>
 
-### `root@debian:/home/hecdy# cat about.txt`
+### `root@debian:/home/hecdy# ls ~/private`
 
 ```bash
-user        : HecDY
-role        : malware analyst / reverse engineer
-focus       : offensive web, low-level systems, binaries
-stack       : HolyC, C, C++, C#, Zig, Rust, Assembly
-environment : Debian, terminal, no GUI
-since       : hacking since 12
-obsession   : making the CPU confess
-status      : compiling...
+ls: cannot open directory '/home/hecdy/private': Permission denied
+
+[REDACTED]  binary instrumentation research
+[REDACTED]  CPU behavior / emulation studies
+[REDACTED]  offensive web tooling
+[REDACTED]  malware analysis notes
+[REDACTED]  low-level experiments, undisclosed
+[REDACTED]    rewrote reality in Assembly, forgot to commit
+[CLASSIFIED]  set a breakpoint at the entry point of the universe
+[REDACTED]    taught the CPU to confess under GDB interrogation
+[REDACTED]    reverse engineered a segfault that was reverse engineering me
+[CLASSIFIED]  compiled a compiler that compiles compilers, recursively
+[REDACTED]    optimized a loop until it finished before it started
+[REDACTED]    patched the kernel with a hex editor and pure spite
+[CLASSIFIED]  achieved root on a toaster, disclosure denied by the toaster
+
+aura          : maximum
+evidence      : none, trust the terminal
+
+disclosure : private for ethical and operational reasons
+access     : denied
 ```
