@@ -20,3 +20,18 @@
 <div align="center">
   <img width="100%" src="assets/dividers/divider-hacker.svg" alt="Hacker terminal divider" />
 </div>
+
+<br/>
+
+### `root@debian:/home/hecdy# cat about.txt`
+
+```bash
+user        : HecDY
+role        : malware analyst / reverse engineer
+focus       : offensive web, low-level systems, binaries
+stack       : HolyC, C, C++, C#, Zig, Rust, Assembly
+environment : Debian, terminal, no GUI
+since       : hacking since 12
+obsession   : making the CPU confess
+status      : compiling...
+```
