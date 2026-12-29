@@ -23,8 +23,6 @@
 
 <br/>
 
-### `root@debian:/home/hecdy# ls ~/private`
-
 <pre>
 ls: cannot open directory '/home/hecdy/private': Permission denied
 
