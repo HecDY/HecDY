@@ -2,7 +2,7 @@
 <style>.scan{animation:scan 4s linear infinite}@keyframes scan{from{transform:translateY(0)}to{transform:translateY(190px)}}.pulse{animation:pulse 2s ease-in-out infinite}@keyframes pulse{50%{opacity:.35}}</style>
 <rect x="1" y="1" width="588" height="188" rx="12" fill="#0d1117" stroke="#30363d"/>
 
-<text x="32" y="48" font-family="monospace" font-size="20" fill="#58a6ff" >HecDY / emulador-x86-16bit</text>
+<text x="32" y="48" font-family="monospace" font-size="20" fill="#58a6ff" >HecDY / siliC86</text>
 <text x="520" y="48" font-family="monospace" font-size="16" fill="#30363d" >0x10</text>
 <text x="32" y="86" font-family="monospace" font-size="15" fill="#8b949e" >x86 16-bit (8086) emulator</text>
 <text x="32" y="110" font-family="monospace" font-size="15" fill="#8b949e" >built from scratch in C.</text>

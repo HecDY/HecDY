@@ -57,7 +57,7 @@
   <a href="https://github.com/HecDY/VessL"><img width="49%" src="assets/svg/animated/card-vessl-v2.svg" alt="VessL" /></a>
   <a href="https://github.com/HecDY/DexSH"><img width="49%" src="assets/svg/animated/card-dexsh-v2.svg" alt="DexSH" /></a>
   <br/>
-  <a href="https://github.com/HecDY/emulador-x86-16bit"><img width="49%" src="assets/svg/animated/card-emulador-v2.svg" alt="emulador-x86-16bit" /></a>
+  <a href="https://github.com/HecDY/siliC86"><img width="49%" src="assets/svg/animated/card-silic86-v2.svg" alt="siliC86" /></a>
   <a href="https://github.com/HecDY/MalvC"><img width="49%" src="assets/svg/animated/card-malvc-v2.svg" alt="MalvC" /></a>
 </div>
 
