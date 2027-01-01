@@ -23,8 +23,9 @@
 
 <br/>
 
+
 <div align="center">
-  <img width="100%" src="assets/svg/animated/dossier-private-v3.svg" alt="Case file, access denied" />
+  <img width="100%" src="https://raw.githubusercontent.com/HecDY/HecDY/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 </div>
 
 <br/>
@@ -67,11 +68,11 @@
   <img width="100%" src="assets/dividers/divider-hacker.svg" alt="Hacker terminal divider" />
 </div>
 
-<div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/HecDY/HecDY/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
-</div>
-
 <br/>
+
+<div align="center">
+  <img width="100%" src="assets/svg/animated/dossier-private-v3.svg" alt="Case file, access denied" />
+</div>
 
 <div align="center">
   <img width="100%" src="assets/dividers/divider-hacker.svg" alt="Hacker terminal divider" />
