@@ -23,9 +23,8 @@
 
 <br/>
 
-
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/HecDY/HecDY/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
+  <img width="100%" src="assets/svg/animated/dossier-private-v3.svg" alt="Case file, access denied" />
 </div>
 
 <br/>
@@ -71,7 +70,7 @@
 <br/>
 
 <div align="center">
-  <img width="100%" src="assets/svg/animated/dossier-private-v3.svg" alt="Case file, access denied" />
+  <img width="100%" src="https://raw.githubusercontent.com/HecDY/HecDY/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 </div>
 
 <div align="center">
